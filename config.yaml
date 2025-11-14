@@ -1,0 +1,14 @@
+mappings:
+  - input:
+      universe: 1
+      start_address: 1      # DMX address 1-512
+      footprint: 16         # Number of channels (e.g., 16-channel LED fixture)
+    
+    destinations:
+      # Copy to Universe 2, starting at address 1
+      - universe: 2
+        start_address: 1
+      
+      # Also copy to Universe 3, starting at address 100
+      - universe: 3
+        start_address: 100
